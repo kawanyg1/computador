@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A História dos Computadores</title>
+    <style>
+        /* Estilo Geral - Preto e Verde Claro */
+        body {
+            background-color: #0d0d0d;
+            color: #33ff66;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: #66ff99;
+            text-align: center;
+            text-transform: uppercase;
+            border-bottom: 2px solid #33ff66;
+            padding-bottom: 10px;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Linha do Tempo */
+        .timeline-item {
+            border-left: 3px solid #33ff66;
+            padding-left: 20px;
+            margin: 30px 0;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 0;
+            width: 13px;
+            height: 13px;
+            background-color: #33ff66;
+            border-radius: 50%;
+        }
+
+        .date {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #99ffbb;
+            background-color: #1a3320;
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        .creator {
+            font-style: italic;
+            color: #80ffaa;
+            margin-bottom: 10px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #33ff66;
+            border-radius: 5px;
+            margin: 15px 0;
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            border-top: 1px solid #33ff66;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>A História da Computação</h1>
+            <p>Do Ábaco à Era dos Microprocessadores</p>
+        </header>
+
+        <main>
+            <section class="timeline-item">
+                <span class="date">c. 2400 a.C.</span>
+                <h2>O Ábaco</h2>
+                <div class="creator">Criador: Mesopotâmios / Babilônios</div>
+                <p>Considerado o ancestral mais antigo da computação. O ábaco é um dispositivo mecânico manual usado para realizar operações aritméticas rapidamente através do deslocamento de contas em hastes.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Abacus_600.jpg" alt="Ábaco Mecânico">
+            </section>
+
+            <section class="timeline-item">
+                <span class="date">1642</span>
+                <h2>A Pascalina</h2>
+                <div class="creator">Criador: Blaise Pascal</div>
+                <p>Uma das primeiras calculadoras mecânicas da história. Criada pelo matemático francês Blaise Pascal para ajudar seu pai no cálculo de impostos, a máquina utilizava engrenagens para realizar somas e subtrações.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Arts_et_Metiers_Pascaline_dsc03869.jpg" alt="Calculadora Pascalina">
+            </section>
+
+            <section class="timeline-item">
+                <span class="date">1837</span>
+                <h2>A Máquina Analítica e o Primeiro Programador</h2>
+                <div class="creator">Criadores: Charles Babbage e Ada Lovelace</div>
+                <p>Charles Babbage projetou a <strong>Máquina Analítica</strong>, o primeiro conceito de um computador mecânico programável de uso geral. <strong>Ada Lovelace</strong> escreveu o primeiro algoritmo para ser processado por essa máquina, tornando-se a <em>primeira programadora da história</em>.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/AnalyticalMachine_Babbage_London.jpg" alt="Máquina Analítica de Babbage">
+            </section>
+
+            <section class="timeline-item">
+                <span class="date">1936</span>
+                <h2>A Máquina de Turing</h2>
+                <div class="creator">Criador: Alan Turing</div>
+                <p>O matemático britânico Alan Turing formalizou os conceitos de algoritmo e computação com a <strong>Máquina de Turing</strong>. Este modelo teórico tornou-se a base fundamental da ciência da computação moderna.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Alan_Turing_Aged_16.jpg" alt="Alan Turing">
+            </section>
+
+            <section class="timeline-item">
+                <span class="date">1946</span>
+                <h2>ENIAC - O Primeiro Computador Digital Eletrônico</h2>
+                <div class="creator">Criadores: John Presper Eckert e John Mauchly</div>
+                <p>O <strong>ENIAC</strong> (Electronic Numerical Integrator and Computer) foi o primeiro computador digital eletrônico de grande escala. Ocupava uma sala inteira de 167 m², pesava cerca de 30 toneladas e utilizava mais de 17.000 válvulas termiônicas.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/ENIAC_Penn1.jpg" alt="Computador ENIAC">
+            </section>
+
+            <section class="timeline-item">
+                <span class="date">1947</span>
+                <h2>A Invenção do Transistor</h2>
+                <div class="creator">Criadores: John Bardeen, Walter Brattain e William Shockley (Bell Labs)</div>
+                <p>A invenção do transistor substituiu as válvulas a vácuo, permitindo que os computadores se tornassem drasticamente menores, mais rápidos, mais baratos e mais eficientes energeticamente, dando início à Segunda Geração de computadores.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Replica-first-transistor.jpg" alt="Réplica do Primeiro Transistor">
+            </section>
+
+            <section class="timeline-item">
+                <span class="date">1971</span>
+                <h2>Intel 4004 - O Primeiro Microprocessador</h2>
+                <div class="creator">Criadores: Federico Faggin, Ted Hoff e Stanley Mazor (Intel)</div>
+                <p>O Intel 4004 reuniu todos os componentes de uma unidade central de processamento (CPU) em um único chip de silicone. Isso abriu caminho para a revolução dos computadores pessoais.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/52/Intel_C4004.jpg" alt="Microprocessador Intel 4004">
+            </section>
+
+            <section class="timeline-item">
+                <span class="date">1976</span>
+                <h2>Apple I e a Revolução dos Pessoais</h2>
+                <div class="creator">Criadores: Steve Wozniak e Steve Jobs</div>
+                <p>Construído manualmente por Steve Wozniak na garagem de Steve Jobs, o Apple I foi um dos primeiros computadores pessoais a ser vendido montado, marcando o nascimento da Apple Inc.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Apple_I_Computer.jpg" alt="Computador Apple I">
+            </section>
+
+            <section class="timeline-item">
+                <span class="date">1981</span>
+                <h2>IBM PC</h2>
+                <div class="creator">Criador: Equipe da IBM (liderada por Don Estridge)</div>
+                <p>O lançamento do IBM PC popularizou o termo "PC" e definiu os padrões de arquitetura para a indústria de computadores pessoais. Ele utilizava o sistema operacional MS-DOS da Microsoft.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/IBM_PC_5150.jpg" alt="IBM PC 5150">
+            </section>
+
+            <section class="timeline-item">
+                <span class="date">1989</span>
+                <h2>A World Wide Web (WWW)</h2>
+                <div class="creator">Criador: Tim Berners-Lee</div>
+                <p>Tim Berners-Lee inventou a World Wide Web no CERN, criando os protocolos HTML, HTTP e o primeiro navegador. Isso transformou os computadores em uma rede global interconectada.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/First_Web_Server.jpg" alt="Primeiro Servidor Web no CERN">
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; História da Computação — Desenvolvido em HTML/CSS Puro</p>
+        </footer>
+    </div>
+
+</body>
+</html>
